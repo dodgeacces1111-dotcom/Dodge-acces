@@ -7,7 +7,9 @@ const SITE = {
   phone: "01011168736",          // الرقم اللي بيظهر للعملاء
   instagram: "https://www.instagram.com/dodge_acces",                 // الصق هنا لينك صفحتك على انستجرام (لازم يبدأ بـ https://)
   tiktok: "https://www.tiktok.com/@dodge_acces",                    // الصق هنا لينك حسابك على تيك توك (لازم يبدأ بـ https://)
-  shipping: 100,                 // سعر الشحن الموحد لكل المحافظات
+  shippingHome: 100,             // الشحن للمحافظات لحد باب البيت
+  shippingMetro: 50,             // الشحن في المترو
+  metroGovs: ["القاهرة", "الجيزة", "القليوبية"],   // المحافظات اللي بيتاح فيها الشحن في المترو
   currency: "جنيه"
 };
 
@@ -25,7 +27,7 @@ const PRODUCTS = [
     category: "necklaces",
     name: "سلسلة اسم عمولة",
     price: 200,
-    image: "name-necklace.jpg",
+    image: "custom-name.jpg",
     desc: "سلسلة بالاسم اللي تختاره، بتتعمل مخصوص.",
     colors: ["ذهبي", "فضي"]
   },

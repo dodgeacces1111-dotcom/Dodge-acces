@@ -1,0 +1,172 @@
+// ===== إعدادات الموقع (غيّر القيم اللي بين العلامات "" بس) =====
+const SITE = {
+  name: "DODGE ACCES",
+  arabicName: "دودج اكسس",
+  tagline: "اكسسوارات بتفرق في إطلالتك",
+  whatsapp: "201011168736",      // للواتساب: بصيغة دولية من غير + ولا صفر في الأول
+  phone: "01011168736",          // الرقم اللي بيظهر للعملاء
+  instagram: "https://www.instagram.com/dodge_acces",                 // الصق هنا لينك صفحتك على انستجرام (لازم يبدأ بـ https://)
+  tiktok: "https://www.tiktok.com/@dodge_acces",                    // الصق هنا لينك حسابك على تيك توك (لازم يبدأ بـ https://)
+  shipping: 100,                 // سعر الشحن الموحد لكل المحافظات
+  currency: "جنيه"
+};
+
+// ===== المنتجات =====
+// لإضافة منتج: انسخ الكتلة كلها من { لحد }, وحطها بعد الفاصلة اللي بعد المنتج اللي قبلها.
+// id: كلمة إنجليزية بدون مسافات (مختلفة لكل منتج)
+// gender: women (حريمي) أو men (رجالي) أو couples (كابلز)
+// category: necklaces (سلاسل) أو bracelets (انسيالات) أو rings (خواتم) — الكابلز فيه سلاسل وانسيالات بس
+// image: اسم ملف الصورة اللي رفعته في الريبو
+// colors: اختياري، مثال ["أسود","ذهبي","فضي"] — لو مفيش ألوان خليها []
+const PRODUCTS = [
+  {
+    id: "name-necklace",
+    gender: "women",
+    category: "necklaces",
+    name: "سلسلة اسم عمولة",
+    price: 200,
+    image: "name-necklace.jpg",
+    desc: "سلسلة بالاسم اللي تختاره، بتتعمل مخصوص.",
+    colors: ["ذهبي", "فضي"]
+  },
+  {
+    id: "bouquet",
+    gender: "women",
+    category: "necklaces",
+    name: "سلسلة البوكيه",
+    price: 200,
+    image: "bouquet.jpg",
+    desc: "سلسلة بتصميم بوكيه ورد، لونها ذهبي.",
+    colors: []
+  },
+  {
+    id: "deer",
+    gender: "women",
+    category: "necklaces",
+    name: "سلسلة الغزالة",
+    price: 150,
+    image: "deer.jpg",
+    desc: "سلسلة بتصميم غصن وحجر لامع، لونها ذهبي.",
+    colors: []
+  },
+  {
+    id: "infinity",
+    gender: "women",
+    category: "necklaces",
+    name: "سلسلة انفنتي",
+    price: 150,
+    image: "infinity.jpg",
+    desc: "سلسلة بتصميم علامة اللانهاية، لونها ذهبي.",
+    colors: []
+  },
+  {
+    id: "lacoste",
+    gender: "men",
+    category: "bracelets",
+    name: "انسيال لاكوست",
+    price: 350,
+    image: "lacoste.jpg",
+    desc: "انسيال رجالي.",
+    colors: ["فضي", "أسود"]
+  },
+  {
+    id: "blaka1",
+    gender: "men",
+    category: "necklaces",
+    name: "سلسلة بلاكة",
+    price: 150,
+    image: "blaka1.jpg",
+    desc: "سلسلة رجالي ببلاكة مستطيلة.",
+    colors: ["فضي", "أسود", "ذهبي"]
+  },
+  {
+    id: "versace",
+    gender: "men",
+    category: "necklaces",
+    name: "سلسلة فرزاتشي",
+    price: 160,
+    image: "versace.jpg",
+    desc: "سلسلة رجالي ببلاكة دايرة.",
+    colors: ["ذهبي", "أسود", "فضي"]
+  },
+  {
+    id: "chess",
+    gender: "men",
+    category: "necklaces",
+    name: "سلسلة شطرنج",
+    price: 160,
+    image: "chess.jpg",
+    desc: "سلسلة رجالي ببلاكة بنقشة شطرنج.",
+    colors: ["ذهبي", "أسود", "فضي"]
+  },
+  {
+    id: "blaka2",
+    gender: "men",
+    category: "necklaces",
+    name: "سلسلة بلاكة",
+    price: 160,
+    image: "blaka2.jpg",
+    desc: "سلسلة رجالي بحجر أسود.",
+    colors: ["ذهبي", "أسود", "فضي"]
+  },
+  {
+    id: "lion",
+    gender: "men",
+    category: "necklaces",
+    name: "سلسلة أسد",
+    price: 160,
+    image: "lion.jpg",
+    desc: "سلسلة رجالي برأس أسد.",
+    colors: ["ذهبي", "أسود", "فضي"]
+  },
+  {
+    id: "always",
+    gender: "couples",
+    category: "necklaces",
+    name: "سلسلة Always",
+    price: 200,
+    image: "always.jpg",
+    desc: "سلسلة كابلز بكلمة Always. السعر للقطعة الواحدة.",
+    colors: ["فضي", "ذهبي"]
+  },
+  {
+    id: "bamboo",
+    gender: "couples",
+    category: "bracelets",
+    name: "أسورة العضمة",
+    price: 115,
+    image: "bamboo.jpg",
+    desc: "أسورة كابلز. السعر للقطعة الواحدة.",
+    colors: ["فضي", "ذهبي"]
+  },
+  {
+    id: "rope",
+    gender: "couples",
+    category: "bracelets",
+    name: "انسيال المجدول",
+    price: 100,
+    image: "rope.jpg",
+    desc: "انسيال كابلز مجدول. السعر للقطعة الواحدة.",
+    colors: ["فضي", "ذهبي"]
+  },
+  {
+    id: "croc",
+    gender: "couples",
+    category: "bracelets",
+    name: "انسيال التمساح",
+    price: 200,
+    image: "croc.jpg",
+    desc: "طقم انسيال كابلز، قطعتين فضي وذهبي بسعر 200.",
+    colors: []
+  },
+  {
+    id: "knot",
+    gender: "couples",
+    category: "bracelets",
+    name: "انسيال عقدة",
+    price: 160,
+    image: "knot.jpg",
+    desc: "انسيال كابلز بتصميم عقدة. السعر للقطعة الواحدة.",
+    colors: ["فضي", "ذهبي"]
+  }
+];

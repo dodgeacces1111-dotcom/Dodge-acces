@@ -10,15 +10,19 @@ const SITE = {
   shippingHome: 100,             // الشحن للمحافظات لحد باب البيت
   shippingMetro: 50,             // الشحن في المترو
   metroGovs: ["القاهرة", "الجيزة", "القليوبية"],   // المحافظات اللي بيتاح فيها الشحن في المترو
-  currency: "جنيه"
+  currency: "جنيه",
+  // ----- ربط لوحة الطلبات (Supabase) — راجع ملف guide.md -----
+  supabaseUrl: "",               // الصق هنا Project URL
+  supabaseKey: ""                // الصق هنا الـ anon public key أو publishable key
 };
 
 // ===== المنتجات =====
 // لإضافة منتج: انسخ الكتلة كلها من { لحد }, وحطها بعد الفاصلة اللي بعد المنتج اللي قبلها.
 // id: كلمة إنجليزية بدون مسافات (مختلفة لكل منتج)
 // gender: women (حريمي) أو men (رجالي) أو couples (كابلز)
-// category: necklaces (سلاسل) أو bracelets (انسيالات) أو rings (خواتم) — الكابلز فيه سلاسل وانسيالات بس
+// category: necklaces (سلاسل) أو bracelets (انسيالات) أو rings (خواتم) — الكابلز فيه سلاسل وانسيالات وخواتم
 // image: اسم ملف الصورة اللي رفعته في الريبو
+// box: اختياري، سعر العلبة الهدية لو عايز العميل يقدر يضيفها (مثال: box: 50)
 // colors: اختياري، مثال ["أسود","ذهبي","فضي"] — لو مفيش ألوان خليها []
 const PRODUCTS = [
   {
@@ -180,5 +184,77 @@ const PRODUCTS = [
     image: "knot.jpg",
     desc: "انسيال كابلز بتصميم عقدة. السعر للقطعة الواحدة.",
     colors: ["فضي", "ذهبي"]
+  },
+  {
+    id: "anta-omri",
+    gender: "women",
+    category: "rings",
+    name: "خاتم أنت عمري",
+    price: 75,
+    image: "anta-omri-2.jpg",
+    desc: "خاتم ذهبي بنقش عربي. ممكن تضيف علبة هدية.",
+    colors: [],
+    box: 50
+  },
+  {
+    id: "lazwardi",
+    gender: "women",
+    category: "necklaces",
+    name: "سلسلة لازوردي",
+    price: 80,
+    image: "lazwardi-2.jpg",
+    desc: "سلسلة بحجر مستطيل لامع.",
+    colors: ["ذهبي", "فضي"]
+  },
+  {
+    id: "rapunzel",
+    gender: "women",
+    category: "necklaces",
+    name: "سلسلة روبانزل",
+    price: 150,
+    image: "rapunzel-2.jpg",
+    desc: "سلسلة بتعليقات ووردة، لونها ذهبي.",
+    colors: []
+  },
+  {
+    id: "four-rings",
+    gender: "women",
+    category: "rings",
+    name: "خاتم الأربعة",
+    price: 150,
+    image: "four-rings.jpg",
+    desc: "خاتم من أربع قطع، لونه ذهبي.",
+    colors: []
+  },
+  {
+    id: "four-rings-couples",
+    gender: "couples",
+    category: "rings",
+    name: "خاتم الأربعة",
+    price: 150,
+    image: "four-rings.jpg",
+    desc: "خاتم من أربع قطع، لونه ذهبي.",
+    colors: []
+  },
+  {
+    id: "sun-moon",
+    gender: "couples",
+    category: "rings",
+    name: "خاتم الشمس والقمر",
+    price: 150,
+    image: "sun-moon.jpg",
+    desc: "خاتم كابلز بتصميم الشمس والقمر.",
+    colors: []
+  },
+  {
+    id: "pandora-ring",
+    gender: "women",
+    category: "rings",
+    name: "خاتم البندورا",
+    price: 150,
+    image: "pandora-ring.jpg",
+    desc: "خاتم بقلب لامع. ممكن تضيف علبة هدية.",
+    colors: ["أبيض", "أحمر", "بينك وأبيض"],
+    box: 50
   }
 ];

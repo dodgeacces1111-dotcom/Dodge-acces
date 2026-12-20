@@ -1,7 +1,7 @@
 // ===== إعدادات الموقع (غيّر القيم اللي بين العلامات "" بس) =====
 const SITE = {
-  name: "DODGE ACCES",
-  arabicName: "دودج اكسس",
+  name: "DODGE-ACCES",
+  arabicName: "DODGE-ACCES",
   tagline: "اكسسوارات بتفرق في إطلالتك",
   whatsapp: "201011168736",      // للواتساب: بصيغة دولية من غير + ولا صفر في الأول
   phone: "01011168736",          // الرقم اللي بيظهر للعملاء
@@ -9,10 +9,11 @@ const SITE = {
   tiktok: "https://www.tiktok.com/@dodge_acces",                    // الصق هنا لينك حسابك على تيك توك (لازم يبدأ بـ https://)
   shippingHome: 100,             // الشحن للمحافظات لحد باب البيت
   shippingMetro: 50,             // الشحن في المترو
-  metroGovs: ["الخط الاول", "الخط التاني", الخط التالت"],   // المحافظات اللي بيتاح فيها الشحن في المترو
+  ringBox: 50,                   // سعر علبة الهدية الافتراضي لكل الخواتم الحريمي (اكتب box: 0 في الخاتم لو مش عايز علبة)
+  metroGovs: ["القاهرة", "الجيزة", "القليوبية"],   // المحافظات اللي بيتاح فيها الشحن في المترو
   currency: "جنيه",
   // ----- ربط لوحة الطلبات (Supabase) — راجع ملف guide.md -----
-  supabaseUrl: "https://tvtheobwvvngjyjoraih.supabase.co/rest/v1/",               // الصق هنا Project URL
+  supabaseUrl: "https://tvtheobwvvngjyjoraih.supabase.co",               // الصق هنا Project URL
   supabaseKey: "sb_publishable_UNUsp5zTgYvZWeoUK5kHBg_cgiiS-mO"                // الصق هنا الـ anon public key أو publishable key
 };
 
@@ -22,6 +23,8 @@ const SITE = {
 // gender: women (حريمي) أو men (رجالي) أو couples (كابلز)
 // category: necklaces (سلاسل) أو bracelets (انسيالات) أو rings (خواتم) — الكابلز فيه سلاسل وانسيالات وخواتم
 // image: اسم ملف الصورة اللي رفعته في الريبو
+// also: اختياري، لو عايز المنتج يظهر كمان في قسم تاني (مثال: also: "couples")
+// soon: اختياري، اكتب soon: true علشان يظهر "هيتوفر قريب" ومينفعش يتطلب
 // box: اختياري، سعر العلبة الهدية لو عايز العميل يقدر يضيفها (مثال: box: 50)
 // colors: اختياري، مثال ["أسود","ذهبي","فضي"] — لو مفيش ألوان خليها []
 const PRODUCTS = [
@@ -222,19 +225,10 @@ const PRODUCTS = [
     category: "rings",
     name: "خاتم الأربعة",
     price: 150,
-    image: "four-rings.jpg",
+    image: "four-rings-2.jpg",
     desc: "خاتم من أربع قطع، لونه ذهبي.",
-    colors: []
-  },
-  {
-    id: "four-rings-couples",
-    gender: "couples",
-    category: "rings",
-    name: "خاتم الأربعة",
-    price: 150,
-    image: "four-rings.jpg",
-    desc: "خاتم من أربع قطع، لونه ذهبي.",
-    colors: []
+    colors: [],
+    also: "couples"
   },
   {
     id: "sun-moon",
@@ -242,7 +236,7 @@ const PRODUCTS = [
     category: "rings",
     name: "خاتم الشمس والقمر",
     price: 150,
-    image: "sun-moon.jpg",
+    image: "sun-moon-2.jpg",
     desc: "خاتم كابلز بتصميم الشمس والقمر.",
     colors: []
   },
@@ -254,7 +248,7 @@ const PRODUCTS = [
     price: 150,
     image: "pandora-ring.jpg",
     desc: "خاتم بقلب لامع. ممكن تضيف علبة هدية.",
-    colors: ["أبيض", "أحمر", "بينك وأبيض"],
+    colors: ["أبيض", "أحمر", "بينك"],
     box: 50
   }
 ];

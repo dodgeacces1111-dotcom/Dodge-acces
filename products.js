@@ -9,11 +9,11 @@ const SITE = {
   tiktok: "https://www.tiktok.com/@dodge_acces",                    // الصق هنا لينك حسابك على تيك توك (لازم يبدأ بـ https://)
   shippingHome: 100,             // الشحن للمحافظات لحد باب البيت
   shippingMetro: 50,             // الشحن في المترو
-  metroGovs: ["القاهرة", "الجيزة", "القليوبية"],   // المحافظات اللي بيتاح فيها الشحن في المترو
+  metroGovs: ["الخط الاول", "الخط التاني", الخط التالت"],   // المحافظات اللي بيتاح فيها الشحن في المترو
   currency: "جنيه",
   // ----- ربط لوحة الطلبات (Supabase) — راجع ملف guide.md -----
-  supabaseUrl: "",               // الصق هنا Project URL
-  supabaseKey: ""                // الصق هنا الـ anon public key أو publishable key
+  supabaseUrl: "https://tvtheobwvvngjyjoraih.supabase.co/rest/v1/",               // الصق هنا Project URL
+  supabaseKey: "sb_publishable_UNUsp5zTgYvZWeoUK5kHBg_cgiiS-mO"                // الصق هنا الـ anon public key أو publishable key
 };
 
 // ===== المنتجات =====

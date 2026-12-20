@@ -240,6 +240,16 @@ const PRODUCTS = [
     desc: "خاتم كابلز بتصميم الشمس والقمر.",
     colors: []
   },
+   {
+    id: "compo1",
+    gender: "couples",
+    category: "necklaces",
+    name: "كومبو مميز",
+    price: 250,
+    image: "compo1.jpeg",
+    desc: ". السعر للقطعتين."
+     colors: []
+  },
   {
     id: "pandora-ring",
     gender: "women",

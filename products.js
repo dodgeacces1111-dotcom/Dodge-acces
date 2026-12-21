@@ -44,7 +44,7 @@ const PRODUCTS = [
     category: "bracelets",
     name: "اسورتين مسمار واسورتين كارتير فضي ودهبي",
     price: 150,
-    image: "compo1",
+    image: "compo1.jpeg",
     desc: "كومبو مميز",
     colors: [],
     box: 50

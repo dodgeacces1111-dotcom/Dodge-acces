@@ -40,7 +40,7 @@ const PRODUCTS = [
   },
   {
     id: "compo11",
-    gender: "coupls",
+    gender: "couples",
     category: "bracelets",
     also: "couples",
     name: "اسورتين مسمار واسورتين كارتير فضي ودهبي",

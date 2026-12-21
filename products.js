@@ -39,6 +39,17 @@ const PRODUCTS = [
     colors: []
   },
   {
+    id: "compo11",
+    gender: "coupls",
+    category: "bracelets",
+    name: "اسورتين مسمار واسورتين كارتير فضي ودهبي",
+    price: 150,
+    image: "compo1",
+    desc: "كومبو مميز",
+    colors: [],
+    box: 50
+  },
+  {
     id: "name-necklace",
     gender: "women",
     category: "necklaces",
